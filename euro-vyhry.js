@@ -458,5 +458,22 @@ window.EURO_PAYOUTS={
       246
     ],
     "source": "https://vyhraj.cz/loterie/eurojackpot/archiv-vysledku/"
+  },
+  "2026-12-08": {
+    "prizes": [
+      null,
+      34160960,
+      3853037,
+      99303,
+      6721,
+      3518,
+      2906,
+      543,
+      408,
+      408,
+      284,
+      210
+    ],
+    "source": "https://vyhraj.cz/loterie/eurojackpot/archiv-vysledku/"
   }
 };
