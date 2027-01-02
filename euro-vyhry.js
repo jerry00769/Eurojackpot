@@ -577,5 +577,22 @@ window.EURO_PAYOUTS={
       247
     ],
     "source": "https://vyhraj.cz/loterie/eurojackpot/archiv-vysledku/"
+  },
+  "2027-01-01": {
+    "prizes": [
+      null,
+      74659658,
+      4210457,
+      147766,
+      8986,
+      4113,
+      2878,
+      637,
+      539,
+      384,
+      313,
+      259
+    ],
+    "source": "https://vyhraj.cz/loterie/eurojackpot/archiv-vysledku/"
   }
 };
